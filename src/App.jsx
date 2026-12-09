@@ -19,7 +19,8 @@ function App() {
           <h1 className="text-5xl/tight font-bold mb-6">Hi, I'm Indra</h1>
           <p className="text-base/loose mb-6 opacity-50">
             Lulusan S-1 Teknik Informatika (IPK 3,67) dengan keahlian pada pengembangan aplikasi Java, 
-            pengelolaan database MySQL, dan analisis data Python. Berpengalaman membangun Sistem Pendukung 
+            pengelolaan database MySQL, dan analisis data menggunakan bahasa pemrogramman Python. 
+            Berpengalaman membangun Sistem Pendukung 
             Keputusan (SPK), sistem informasi perpustakaan sekolah, serta model prediksi machine learning 
             dengan fondasi teknis jaringan komputer dasar.
           </p>
@@ -61,7 +62,7 @@ function App() {
             <div className="flex items-center gap-6">
               <div>
                 <h1 className="text-4xl mb-1">
-                  45 <span className="text-violet-500">+</span>
+                  10 <span className="text-violet-500">+</span>
                 </h1>
                 <p>Proyek Selesai</p>
               </div>
@@ -128,8 +129,14 @@ function App() {
                     ))}
                   </div>
                   <div className="mt-8 text-center">
-                    <a href="https://github.com/Indra-15/" className="bg-violet-700 p-3 rounded-lg block border
-                    bg-zinc-600 hover:bg-violet-600">Lihatt Website</a>
+                    {/* <a href="https://github.com/Indra-15/" className="bg-violet-700 p-3 rounded-lg block border
+                    bg-zinc-600 hover:bg-violet-600">Lihatt Website</a> */}
+                    <a href={proyek.link}
+                      target="_blank" rel="noopener noreferrer"
+                      className="bg-violet-700 p-3 rounded-lg block border
+                      bg-zinc-600 hover:bg-violet-600">
+                      Lihat Hasil
+                    </a>
                   </div>
                 </div>
               </div>

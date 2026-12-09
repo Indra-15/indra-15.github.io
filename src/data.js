@@ -121,6 +121,7 @@ export const listProyek = [
     desk: "Merancang Sistem Pendukung Keputusan Pemilihan Ransel Pendakian Gunung Berbasis Desktop Menggunakan " +
           "Metode Analytical Hierarchy Process.",
     tools: ["Apache Netbeans", "Jaspersoft Studio", "XAMPP", "Darw IO", "Java", "Mig Layout", "MySQL"],
+    link: "https://github.com/Indra-15/SPK-AHP-Ransel-Pendakian", // <-- link menuju proyek
     dad: "200",
   },
   {
@@ -130,6 +131,7 @@ export const listProyek = [
     desk: "Merancang Sistem Informasi Perpustakaan berbasis desktop pada SMP Sejahtera 2 Cileungsi yang dapat " +
           "membantu staf dalam mengelola perpustakaan sekolah.",
     tools: ["Apache Netbeans", "Jaspersoft Studio", "XAMPP", "Drwa IO", "Java", "JCalendar", "MySQL"],
+    link: "https://github.com/Indra-15/Aplikasi-Perpustakaan",
     dad: "300",
   },
   {
@@ -140,6 +142,7 @@ export const listProyek = [
           "(training) dan data historis balapan paruh musim 2025 (training) " +
           "dengan model mechine learning logistic regression.",
     tools: ["Google Colab", "Python", "Pandas", "Numpy", "Matplotlib", "Seaborn"],
+    link: "https://colab.research.google.com/drive/1RhjkmwmDF1jTOKsYDsfhj6bDUBfYsyCY?usp=sharing",
     dad: "400",
   },
   {
@@ -149,7 +152,8 @@ export const listProyek = [
     desk: "Membuat website landing page sederhana untuk company profile. Dalam website tersebut " +
           "profile singkat perusahaan, client yang menjalin kemitraan, kenis pelayanan, portofolio " +
           "perusahaan, dan form contact.",
-    tools: ["Materialize", "HTML", "CSS", "Java Script","Sass"],
+    tools: ["Materialize", "HTML", "CSS", "Java Script"],
+    link: "https://indra-15.github.io/company-profie/",
     dad: "500",
   },
 ];
