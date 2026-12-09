@@ -26,7 +26,7 @@ function App() {
           </p>
           <div className="flex items-center sm:gap-4 gap-2">
             {/* Download cv untuk desktop */}
-            <a href={`${import.meta.env.BASE_URL}assets/CV/CV_Indra.pdf`} download="CV_Indra.pdf"
+            <a href={`${import.meta.env.BASE_URL}assets/cv/CV_Indra.pdf`} download="CV_Indra.pdf"
             className="bg-violet-700 p-4 rounded-2xl hover:bg-violet-600">
               Download CV <i className="ri-download-line ri-lg"></i></a>
             {/* Lihat cv untuk mobile */}
