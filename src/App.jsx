@@ -25,20 +25,18 @@ function App() {
             dengan fondasi teknis jaringan komputer dasar.
           </p>
           <div className="flex items-center sm:gap-4 gap-2">
-            {/* Download cv untuk desktop
+            {/* Download cv */}
             <a href="./assets/cv/CV_Indra.pdf" download="CV_Indra.pdf"
             className="bg-violet-700 p-4 rounded-2xl hover:bg-violet-600">
-              Download CV <i className="ri-download-line ri-lg"></i></a> */}
-            {/* Desktop */}
-            <a
+              Download CV <i className="ri-download-line ri-lg"></i></a>
+            {/* Jika ingin menggunakan view dan download */}
+            {/* <a
               href="/assets/cv/CV_Indra.pdf"
               download="CV_Indra.pdf"
               className="hidden md:inline-block bg-violet-700 p-4 rounded-2xl hover:bg-violet-600"
             >
               Download CV <i className="ri-download-line ri-lg"></i>
             </a>
-
-            {/* Mobile */}
             <a
               href="/assets/cv/CV_Indra.pdf"
               target="_blank"
@@ -46,7 +44,7 @@ function App() {
               className="inline-block md:hidden bg-violet-700 p-4 rounded-2xl hover:bg-violet-600"
             >
               View CV <i className="ri-eye-line ri-lg"></i>
-            </a>
+            </a> */}
             <a href="#proyek" className="bg-zinc-700 p-4 rounded-2xl hover:bg-zinc-600">
               Lihat Proyek <i className="ri-arrow-down-line ri-lg"></i>
             </a>
