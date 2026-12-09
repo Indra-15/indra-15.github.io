@@ -25,7 +25,7 @@ function App() {
             dengan fondasi teknis jaringan komputer dasar.
           </p>
           <div className="flex items-center sm:gap-4 gap-2">
-            <a href="./assets/cv/CV-Indra.pdf" download="CV_Indra.pdf"
+            <a href="./assets/cv/CV_Indra.pdf" download="CV_Indra.pdf"
             className="bg-violet-700 p-4 rounded-2xl hover:bg-violet-600">
               Download CV <i className="ri-download-line ri-lg"></i></a>
             <a href="#proyek" className="bg-zinc-700 p-4 rounded-2xl hover:bg-zinc-600">
